@@ -1,0 +1,4 @@
+question,optionA,optionB,optionC,correct
+"p5.js 是基於哪種語言的函式庫？","Python","JavaScript","Java",1
+"哪個 p5.js 函數用來載入資料？","loadData","loadTable","loadCSV",1
+"setup() 函數在程式中會執行幾次？","無限次","一次","兩次",1
